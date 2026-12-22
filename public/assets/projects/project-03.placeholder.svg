@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M80 0 H0 V80" fill="none" stroke="#EFE9DD" stroke-opacity=".06" stroke-width="1.5"/>
+    </pattern>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F29BB0" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#F29BB0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="#101013"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1130" cy="450" r="400" fill="url(#halo)"/>
+  <circle cx="1130" cy="450" r="286" fill="none" stroke="#EFE9DD" stroke-opacity=".8" stroke-width="2.5"/>
+  <circle cx="1130" cy="450" r="206" fill="none" stroke="#F29BB0" stroke-width="2.5" stroke-dasharray="3 12" stroke-linecap="round"/>
+  <circle cx="1130" cy="450" r="84" fill="#F29BB0"/>
+  <path d="M0 -16 L4.5 -4.5 L16 0 L4.5 4.5 L0 16 L-4.5 4.5 L-16 0 L-4.5 -4.5 Z" transform="translate(1130 450) scale(2.6)" fill="#121214" opacity="1"/>
+  <path d="M0 -16 L4.5 -4.5 L16 0 L4.5 4.5 L0 16 L-4.5 4.5 L-16 0 L-4.5 -4.5 Z" transform="translate(1398 232) scale(1.7)" fill="#EFE9DD" opacity="0.9"/>
+  <path d="M0 -16 L4.5 -4.5 L16 0 L4.5 4.5 L0 16 L-4.5 4.5 L-16 0 L-4.5 -4.5 Z" transform="translate(842 662) scale(1.4)" fill="#F29BB0" opacity="1"/>
+  <text x="80" y="610" font-family="Georgia, 'Times New Roman', serif" font-size="420" letter-spacing="-20" fill="#EFE9DD">03</text>
+  <text x="88" y="708" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="74" letter-spacing="-1" fill="#F29BB0">playground</text>
+  
+  <g stroke="#EFE9DD" stroke-width="2" opacity="0.45">
+    <path d="M40 78 V40 H78"/><path d="M1522 40 H1560 V78"/>
+    <path d="M40 822 V860 H78"/><path d="M1522 860 H1560 V822"/>
+  </g>
+  <text x="86" y="106" font-family="'Courier New', Courier, monospace" font-size="24" font-weight="700" letter-spacing="4" fill="#EFE9DD">SELECTED WORK / SAMPLE SLOT 03</text>
+  <text x="1514" y="838" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="24" font-weight="700" letter-spacing="2" fill="#F29BB0">PREVIEW PLACEHOLDER &#8212; project-03.png</text>
+</svg>
